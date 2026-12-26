@@ -5,9 +5,9 @@ A simple web app that tells you how many classes you can skip(bunk) and still ke
 ## Features
 
 - Enter the number of classes you have **attended** and the number of classes **held**.
-- Shows your current attendance percentage
+- Shows your current attendance percentage.
 - Shows how many more classes you can safely bunk.
-- Runs fully in the browser, with no isolation or backend
+- Runs fully in the browser, with no installation or backend.
 
 ## How to use
 
