@@ -6,14 +6,19 @@ A simple web app that tells you how many classes you can skip(bunk) and still ke
 
 - Enter the number of classes you have **attended** and the number of classes **held**.
 - Shows your current attendance percentage.
+- If you are at 75% or above, shows how many classes you can bunk
+- If you are below 75%, shows how many classes you must attend to get back to 75%
 - Shows how many more classes you can safely bunk.
 - Runs fully in the browser, with no installation or backend.
 
 ## How to use
 
 1.Open `index.html` in any web browser.
+
 2.Enter the classes** attended**.
+
 3.Enter the total classes ** held**.
+
 4.Click the calculate button to see the result.
 
 ## How it works 
